@@ -1,3 +1,4 @@
+// Good for encrypting response data from API
 const { lock, unlock } = require('./Vault');
 const password = 'thisisastrongpassword123';
 
@@ -18,3 +19,4 @@ console.log(person.name);
 
 const unlocked = unlock(person, password);
 console.log(unlocked);
+
