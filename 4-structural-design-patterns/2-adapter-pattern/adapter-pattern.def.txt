@@ -1,0 +1,7 @@
+The Adapter pattern wraps a component whose API doesn’t match what your code expects and translates calls so existing code keeps working. Here, LokiAdapter makes LokiJS speak LowDB’s defaults / get / push / write shape so Db stays the same.
+
+Useful when: 
+- swapping databases or SDKs, 
+- plugging in legacy or third-party services, 
+- supporting multiple vendors behind one interface, or 
+- substituting mocks in tests without rewriting callers.
